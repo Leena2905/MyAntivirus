@@ -22,3 +22,5 @@ A modern antivirus scanner with quarantine management, cloud lookups (VirusTotal
   - Rate limit handling
   - Exportable scan results
 
+<img width="975" height="591" alt="image" src="https://github.com/user-attachments/assets/7a5353f4-5bb2-4893-b84a-ca170b3712aa" />
+<img width="982" height="592" alt="image" src="https://github.com/user-attachments/assets/91164327-bd00-42d6-bb30-2b427ff0544a" />
